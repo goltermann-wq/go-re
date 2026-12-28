@@ -10,12 +10,12 @@
   }
   function css(){
     var st=document.createElement('style');
-    st.textContent='#gore-consent{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#f8f8f4;color:#3e3d35;border-top:1px solid #3e3d35;font:14px/1.5 "Helvetica Neue",Arial,sans-serif;padding:18px 20px}'+
+    st.textContent='#gore-consent{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#fff;color:#111;border-top:1px solid #111;font:14px/1.5 "Helvetica Neue",Arial,sans-serif;padding:18px 20px}'+
     '#gore-consent .gc-in{max-width:1100px;margin:0 auto;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}'+
-    '#gore-consent p{margin:0;flex:1 1 420px;max-width:680px}#gore-consent a{color:#3e3d35;text-decoration:underline}'+
+    '#gore-consent p{margin:0;flex:1 1 420px;max-width:680px}#gore-consent a{color:#111;text-decoration:underline}'+
     '#gore-consent .gc-b{display:flex;gap:10px;flex:0 0 auto}'+
-    '#gore-consent button{font:inherit;cursor:pointer;padding:11px 22px;border:1px solid #3e3d35;background:#f8f8f4;color:#3e3d35;border-radius:0;letter-spacing:.02em}'+
-    '#gore-consent button:hover,#gore-consent button:focus-visible{background:#3e3d35;color:#f8f8f4;outline:none}'+
+    '#gore-consent button{font:inherit;cursor:pointer;padding:11px 22px;border:1px solid #111;background:#fff;color:#111;border-radius:0;letter-spacing:.02em}'+
+    '#gore-consent button:hover,#gore-consent button:focus-visible{background:#111;color:#fff;outline:none}'+
     '@media(max-width:600px){#gore-consent .gc-b{width:100%}#gore-consent button{flex:1}}';
     document.head.appendChild(st);
   }
@@ -24,7 +24,7 @@
     if(document.getElementById('gore-consent'))return;
     css();
     var d=document.createElement('div');d.id='gore-consent';d.setAttribute('role','dialog');d.setAttribute('aria-label','Einwilligung');
-    d.innerHTML='<div class="gc-in"><p>Wir möchten mit Google Ads messen, welche Anzeigen zu Anfragen führen. Dafür wird nur mit Ihrer Einwilligung ein Google-Tag geladen, der Cookies setzt und Daten an Google übermittelt. Sie können jederzeit widerrufen. Mehr in der <a href="/datenschutz/">Datenschutzerklärung</a>.</p><div class="gc-b"><button type="button" id="gc-no">Ablehnen</button><button type="button" id="gc-yes">Akzeptieren</button></div></div>';
+    d.innerHTML='<div class="gc-in"><p>Diese Website misst mit Google Ads, welche Anzeigen zu Anfragen führen. Dafür wird nur mit Ihrer Einwilligung ein Google-Tag geladen, der Cookies setzt und Daten an Google übermittelt. Sie können jederzeit widerrufen. Mehr in der <a href="/datenschutz/">Datenschutzerklärung</a>.</p><div class="gc-b"><button type="button" id="gc-no">Ablehnen</button><button type="button" id="gc-yes">Akzeptieren</button></div></div>';
     document.body.appendChild(d);
     document.getElementById('gc-yes').onclick=function(){set('granted');close();load()};
     document.getElementById('gc-no').onclick=function(){set('denied');close()};
