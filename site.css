@@ -48,10 +48,6 @@ h1{font-weight:400;font-size:clamp(40px,6.6vw,92px);line-height:1.02;letter-spac
 
 /* Start */
 .hero video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#e8e6e1}
-.ton-z{display:flex;justify-content:flex-end}
-.ton{font:inherit;font-size:13px;line-height:1.4;letter-spacing:.005em;color:var(--mute);background:none;border:0;padding:9px 0 0;cursor:pointer}
-.ton:hover,.ton[aria-pressed="true"]{color:var(--ink)}
-.ton:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .intro{margin-top:clamp(36px,5vw,72px)}
 .intro h1{font-size:clamp(27px,2.7vw,40px);line-height:1.12;letter-spacing:-.02em;max-width:11em}
 .more{text-align:right;font-size:15px;padding-top:.4em}
